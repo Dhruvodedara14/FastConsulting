@@ -10,7 +10,7 @@ const testimonials = [
       "FastConsulting made my company registration completely stress-free. Everything was handled professionally and on time.",
   },
   {
-    name: "Sneha Mehta",
+    name: "Dhruv odedara",
     role: "Freelancer",
     message:
       "Their team explained every step clearly and helped me with GST registration quickly. Highly recommended!",
